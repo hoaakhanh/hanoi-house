@@ -6,7 +6,7 @@ services: # Khai báo service
       POSTGRES_PASSWORD: hanoihouse
       POSTGRES_DB: hanoihouse
     ports:
-      - "5432:5432" # Ánh xạ cổng - Cấu trúc là: PORT_MAY_CA_NHAN:PORT_CONTAINER
+      - "5433:5432" # Ánh xạ cổng - Cấu trúc là: PORT_MAY_CA_NHAN:PORT_CONTAINER
     volumes:
       - pgdata:/var/lib/postgresql/data # Lưu dữ liệu
 
